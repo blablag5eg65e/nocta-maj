@@ -1,0 +1,9 @@
+Nocta utilise ces composants libres :
+
+- HT-Demucs v4 (Meta AI, licence MIT) : modèle de séparation voix / batterie / basse / reste,
+  converti au format ONNX pour fonctionner hors ligne. https://github.com/facebookresearch/demucs
+- ONNX Runtime (Microsoft, licence MIT) : moteur qui fait tourner le modèle. https://onnxruntime.ai
+- lamejs (licence LGPL-3.0, d'après LAME) : encodage MP3. https://github.com/zhuker/lamejs
+- Inter (licence SIL OFL 1.1) : police de l'interface.
+- Microsoft Visual C++ Redistributable (Distributable Code for Visual Studio 2022) :
+  msvcp140*.dll et vcruntime140*.dll, nécessaires à ONNX Runtime sous Windows.
