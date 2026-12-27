@@ -1,6 +1,6 @@
 {
- "version": "1.17.0",
+ "version": "1.17.1",
  "base": "1.14.0",
- "fichier": "nocta-1.17.0.maj",
- "sha256": "d16d4945082bfc5ab38e30c9ec7f8b07320c23ba7f44ccdd96c4fa5f85dbb345"
+ "fichier": "nocta-1.17.1.maj",
+ "sha256": "337463f07581c0eec98bc9cbbdb2357c12ce7d8518729e1d34267b8a0899c6e9"
 }
