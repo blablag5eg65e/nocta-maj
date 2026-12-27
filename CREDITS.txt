@@ -9,3 +9,5 @@ Nocta utilise ces composants libres :
   msvcp140*.dll et vcruntime140*.dll, nécessaires à ONNX Runtime sous Windows.
 - DeepFilterNet 3 (Hendrik Schröter, licences MIT et Apache 2.0) : IA qui nettoie la voix, au format ONNX,
   modèle d'origine non modifié (fichier voix-ia.bin). https://github.com/Rikorose/DeepFilterNet
+- Moteur du casque direct (nocta-direct.exe) : code de Nocta, compilé avec Zig ; il embarque les bibliothèques
+  libc++ / libunwind / compiler-rt (LLVM, licence Apache 2.0 avec exceptions LLVM) et mingw-w64 (licence ZPL 2.1 et domaine public).
