@@ -7,3 +7,5 @@ Nocta utilise ces composants libres :
 - Inter (licence SIL OFL 1.1) : police de l'interface.
 - Microsoft Visual C++ Redistributable (Distributable Code for Visual Studio 2022) :
   msvcp140*.dll et vcruntime140*.dll, nécessaires à ONNX Runtime sous Windows.
+- DeepFilterNet 3 (Hendrik Schröter, licences MIT et Apache 2.0) : IA qui nettoie la voix, au format ONNX,
+  modèle d'origine non modifié (fichier voix-ia.bin). https://github.com/Rikorose/DeepFilterNet
